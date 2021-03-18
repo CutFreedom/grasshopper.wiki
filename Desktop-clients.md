@@ -29,8 +29,11 @@ the results.
 
 The `dmg` file is easily mounted on a recent macOS system. However, if you are working
 on (say) Ubuntu, then the normal tool chain will **not** work for you, as these
-`.dmg` files use the new **LZFSE** compression format. This format is not recognized
-by **dmg2img** nor **7z**. **darling-dmg** can do it with modifications.
+`.dmg` files use the new [**LZFSE**](https://github.com/lzfse/lzfse)
+compression format. This format is not recognized
+by **dmg2img** nor **7z**.
+[**darling-dmg**](https://github.com/darlinghq/darling-dmg)
+can do it with modifications.
 
 ### darling-dmg
 
