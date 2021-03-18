@@ -34,7 +34,8 @@ by **dmg2img** nor **7z**. **darling-dmg** can do it with modifications.
 
 ### darling-dmg
 
-**darling-dmg** has a "standalone" build mode, or as part of a larger system. When
+[**darling-dmg**](https://github.com/darlinghq/darling-dmg)
+has a "standalone" build mode, or as part of a larger system. When
 built in standalone mode (what we want), it does not include **LZFSE** for some
 reason. One change to `CMakeLists.txt` is needed: add `-llzfse` to the link
 libraries on line 99. Then, run cmake with an additional option:
