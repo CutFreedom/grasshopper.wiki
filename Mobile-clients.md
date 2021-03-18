@@ -4,4 +4,4 @@ version 3.12.2
 
 
 Exported .ipa from iOS:
-version 4.14.1 soon
+version 4.14.1 [Download](https://ufile.io/otd2a8nv)
