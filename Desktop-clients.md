@@ -49,3 +49,10 @@ Mount the dmg with:
 
 It will be mounted readonly, and you can find `app.asar` at
 `${appname}.app/Contents/Resources/app.asar`
+
+### 7zip
+
+According to https://www.7-zip.org/history.txt, it looks like version 18.01
+supports the new LZFSE format. Ubuntu 18.04 and 20.04 install version 16.02.
+
+TODO: test a recipe to reach `app.asar` via an upgraded 7zip
