@@ -15,7 +15,9 @@ pyrope-a-apis-pub-alb-1932967943.us-west-2.elb.amazonaws.com. 45 IN A 52.42.218.
 pyrope-a-apis-pub-alb-1932967943.us-west-2.elb.amazonaws.com. 45 IN A 52.26.149.225
 ```
 
-The server provisioning that endpoint is IIS:
+### IIS provisioning
+
+IIS appears to be servicing certain endpoints:
 ```
 > GET /materials/MachineFamilies HTTP/2
 > Host: apis.cricut.com
@@ -30,4 +32,27 @@ The server provisioning that endpoint is IIS:
 < server: Microsoft-IIS/10.0
 < x-stackifyid: V2|[..snip..]
 < x-powered-by: ASP.NET
+```
+
+### nginx provisioning
+
+nginx appears to be servicing certain endpoints:
+```
+https://apis.cricut.com/v4/Lookups/GetAppSessionData?appName=Gliese
+HTTP/2 200 
+date: Sat, 20 Mar 2021 06:43:20 GMT
+content-type: application/json; charset=utf-8
+content-length: 1026
+cache-control: no-cache
+pragma: no-cache
+expires: -1
+set-cookie: SessionID-Prod=074e2c8e-4789-eb11-aac5-0289e077fa8f; expires=Sat, 03 Apr 2021 06:43:20 GMT; domain=.cricut.com; path=/
+set-cookie: SelectedCountryID=312; domain=.cricut.com; path=/
+set-cookie: Country-Code=US; domain=.cricut.com; path=/
+server: nginx
+x-powered-by: PHP/5.4.45
+access-control-allow-credentials: true
+access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS, HEAD
+access-control-expose-headers: X-Content-Length
+access-control-allow-headers: Origin, X-Requested-With, Content-Type, Accept
 ```
