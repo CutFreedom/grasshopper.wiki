@@ -96,3 +96,9 @@ The static sites all return `200 OK` for the observed requests.
 
 The `apis` endpoint has a mix of availability to unauthenticated requests,
 and requiring authentication.
+
+----
+
+### Dumb/simple probing
+
+```for i in `cat links-capture`; do echo $i ; curl -I -X GET $i ; done```
