@@ -2,6 +2,21 @@ Fetch the metadata using:
 `$ curl https://apis.cricut.com/materials/MachineFamilies`
 
 This returns a JSON format response, which you can store and then beautify.
+See the capture for what this looks like.
+
+## Machine Types
+
+The capture below has no parameters. However, it has been observed that
+a client generates a URL such as:
+`https://apis.cricut.com/materials/MachineFamilies?machineTypeIdsToInclude=7%2C%0A8%2C%0A9%2C%0A10%2C%0A11%2C%0A12%2C%0A14%2C%0A15`
+
+That parameter reads: `7,8,9,10,11,12,14,15`  (note that `13` is absent)
+
+In the capture, observe `includedMachineTypeIDs` for possible correlation.
+
+
+## Metadata capture
+
 On March 20, 2021, the response looks like:
 
 ```
