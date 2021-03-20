@@ -2,7 +2,7 @@
 
 ## Special Tools:
 1. Star and Phillips head bits
-2. Offset screw driver or mini screw driver to get to screws in carriage rail
+2. Offset screw driver or mini screw driver (Phillips head) to get to screws in carriage rail
 3. Plastic pry bar
 
 ## Taking off Top Cover
