@@ -66,6 +66,9 @@ http://static.cricut.com/android/subscription/ca/en/xxxhdpi/ca_background.png
 http://static.cricut.com/ios/blocklistedbuilds
 http://static.cricut.com/ios/minimumrequiredbuild
 http://static.cricut.com/ios/whatsnew/4.3.0-1%403x.jpg
+
+https://staticcontent.cricut.com/maintenance/data.json
+
 https://apis.cricut.com/canvas/Canvases/put
 https://apis.cricut.com/content/Images/PushUserImagesToSearch
 https://apis.cricut.com/images/v1/images/categories/headers
@@ -87,5 +90,9 @@ https://apis.cricut.com/v4/Users/GetUserPreferencesAsync
 https://apis.cricut.com/v4/Users/IsUserLoggedIn
 https://apis.cricut.com/v4/Users/Login
 https://apis.cricut.com/v4/Users/SaveUserPreferencesAsync
-https://staticcontent.cricut.com/maintenance/data.json
 ```
+
+The static sites all return `200 OK` for the observed requests.
+
+The `apis` endpoint has a mix of availability to unauthenticated requests,
+and requiring authentication.
