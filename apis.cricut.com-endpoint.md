@@ -1,6 +1,6 @@
 The host `apis.cricut.com` is not listening on port 80. Only port 443.
 
-The hostname is an AWS Elastic Load Balancing endpoint. Thus, it has multiple IPS:
+The hostname is an AWS Elastic Load Balancing endpoint. Thus, it has multiple IP addresses:
 
 ```
 $ dig apis.cricut.com
