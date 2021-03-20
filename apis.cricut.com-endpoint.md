@@ -92,10 +92,14 @@ https://apis.cricut.com/v4/Users/Login
 https://apis.cricut.com/v4/Users/SaveUserPreferencesAsync
 ```
 
-The static sites all return `200 OK` for the observed requests.
+The static sites all return `200 OK` for the observed requests,
+and are served directly from **Amazon S3**
 
 The `apis` endpoint has a mix of availability to unauthenticated requests,
 and requiring authentication.
+
+The `v4` endpoints are served by **nginx**, and the rest are served by
+**IIS**. (exception: the `content` path appears to be served by **nginx**)
 
 ----
 
