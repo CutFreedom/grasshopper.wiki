@@ -59,7 +59,7 @@ access-control-allow-headers: Origin, X-Requested-With, Content-Type, Accept
 
 # Known request endpoints
 
-From a traffic capture, we know about these endpoints:
+From a traffic capture ("session 2"), we know about these endpoints:
 
 ```
 http://static.cricut.com/android/subscription/ca/en/xxxhdpi/ca_background.png
