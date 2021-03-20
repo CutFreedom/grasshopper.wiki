@@ -56,3 +56,36 @@ access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS, HEAD
 access-control-expose-headers: X-Content-Length
 access-control-allow-headers: Origin, X-Requested-With, Content-Type, Accept
 ```
+
+# Known request endpoints
+
+From a traffic capture, we know about these endpoints:
+
+```
+http://static.cricut.com/android/subscription/ca/en/xxxhdpi/ca_background.png
+http://static.cricut.com/ios/blocklistedbuilds
+http://static.cricut.com/ios/minimumrequiredbuild
+http://static.cricut.com/ios/whatsnew/4.3.0-1%403x.jpg
+https://apis.cricut.com/canvas/Canvases/put
+https://apis.cricut.com/content/Images/PushUserImagesToSearch
+https://apis.cricut.com/images/v1/images/categories/headers
+https://apis.cricut.com/images/v1/images/filterTypes
+https://apis.cricut.com/materials/MachineFamilies
+https://apis.cricut.com/materials/Machines/registered
+https://apis.cricut.com/pens/Pens
+https://apis.cricut.com/profiles/v1/Profiles/cricutId/9214428
+https://apis.cricut.com/projects/CanvasMigrationQueue
+https://apis.cricut.com/projects/v1/Projects/search
+https://apis.cricut.com/projects/v1/projects/favorites/605128e2f5859d5cb5358d83
+https://apis.cricut.com/tags/v1/Categories
+https://apis.cricut.com/v4/Entitlements/GetImageSetGroupExpirations
+https://apis.cricut.com/v4/Lookups/GetAppSessionData
+https://apis.cricut.com/v4/ShoppingCart/Quote
+https://apis.cricut.com/v4/Subscription/UserCricutAccessStatus
+https://apis.cricut.com/v4/Users/GetLoggedInUser
+https://apis.cricut.com/v4/Users/GetUserPreferencesAsync
+https://apis.cricut.com/v4/Users/IsUserLoggedIn
+https://apis.cricut.com/v4/Users/Login
+https://apis.cricut.com/v4/Users/SaveUserPreferencesAsync
+https://staticcontent.cricut.com/maintenance/data.json
+```
