@@ -25,3 +25,19 @@ Default shapes has this entry:
 
 Encryptionkey is static, data changes.
 
+----
+
+To work with the `.chls` file from the Ubuntu command line, follow the
+install instructions at:
+https://www.charlesproxy.com/documentation/installation/apt-repository/
+
+For a quick overview, the files can be converted to `.csv` via:
+`$ charles convert cricut-session.chls session1.csv`
+
+The sessions can be exported as `.xml` files, which will require another
+program/utility to parse the content and view in close detail. The `.har`
+format is also an option, but both session files generate an exception
+during the format conversion.
+
+Note: the `convert` process uses the file extension to determine the
+output file format. Choose: `.csv`, `.xml`, `.har`
