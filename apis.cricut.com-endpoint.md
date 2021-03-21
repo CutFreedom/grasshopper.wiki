@@ -105,4 +105,4 @@ The `v4` endpoints are served by **nginx**, and the rest are served by
 
 ### Dumb/simple probing
 
-```for i in `cat links-capture`; do echo $i ; curl -I -X GET $i ; done```
+```for i in `cat links-capture`; do echo $i ; curl -s -I -X GET $i ; done```
