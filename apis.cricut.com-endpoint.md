@@ -98,8 +98,11 @@ and are served directly from **Amazon S3**
 The `apis` endpoint has a mix of availability to unauthenticated requests,
 and requiring authentication.
 
-The `v4` endpoints are served by **nginx**, and the rest are served by
-**IIS**. (exception: the `content` path appears to be served by **nginx**)
+The `v4` endpoints are served by **nginx** and **PHP/5..**.
+
+The `content` paths appear to be served by **nginx** and **PHP/7..**.
+
+The rest are served by **IIS**.
 
 ----
 
