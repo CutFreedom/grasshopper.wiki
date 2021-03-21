@@ -60,3 +60,19 @@ According to https://www.7-zip.org/history.txt, it looks like version 18.01
 supports the new LZFSE format. Ubuntu 18.04 and 20.04 install version 16.02.
 
 TODO: test a recipe to reach `app.asar` via an upgraded 7zip
+
+## Unpacking the `.asar`
+
+Once you have mounted the `.dmg` (per above), then you can unpack the
+Electron app (in `app.asar`) using the `unpack.py` script. Give it the mount
+point of the `.dmg` and it will locate the application, and then the
+`app.asar` file.
+For example:
+
+`$ ./unpack.py /mnt/point app.6.6.121`
+
+The contents of `app.asar` will then be extracted into the given directory.
+
+If you have an extracted app, and are unclear about its version, then it is
+easily discoverable: `head -1 package.json`
+
