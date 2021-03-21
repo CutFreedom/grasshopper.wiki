@@ -19,7 +19,7 @@ pyrope-a-apis-pub-alb-1932967943.us-west-2.elb.amazonaws.com. 45 IN A 52.26.149.
 
 IIS appears to be servicing certain endpoints:
 ```
-$ curl -v https://apis.cricut.com/tags/v1/Categories
+$ curl -v https://apis.cricut.com/materials/MachineFamilies
 [..snip..]
 > GET /materials/MachineFamilies HTTP/2
 > Host: apis.cricut.com
