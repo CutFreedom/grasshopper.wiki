@@ -1,4 +1,6 @@
-The host `apis.cricut.com` is not listening on port 80. Only port 443.
+The host `apis.cricut.com` is not listening on port 80. Only port 443. The client
+begins the conversation with HTTP/2.0; there does not appear to be any negotiation,
+but simply an assumption of 2.0.
 
 The hostname is an AWS Elastic Load Balancing endpoint. Thus, it has multiple IP addresses:
 
